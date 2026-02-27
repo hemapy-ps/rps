@@ -1,14 +1,14 @@
 # Create a rock, paper, scissor game
 import random
-#from colorama import init,  Fore
-#init(autoreset=True)
+from colorama import init, Fore, Style
+init(autoreset=True)
 
 # 3 options to take from
 choices = ["rock","paper","scissors"] 
 player_score = 0
 computer_score = 0
 
-print("Welcome to rock, paper, scissors game\n")
+print(Fore.MAGENTA + "Welcome to rock, paper, scissors game\n")
 
 while True:
     # add a score
@@ -31,26 +31,22 @@ while True:
     print("Your opponent chooses:",computer)
     # Need to create what to do depending on different outcomes
     if player == computer:
-        print("Oh its a tie!\n") 
+        print(Fore.BLUE + "Oh its a tie!\n") 
 
     elif player == "rock" and computer == "scissors":
-        print("You win Rockstar!\n")
+        print(Fore.GREEN + "You win Rockstar!\n")
         player_score += 1
     elif player == "scissors" and computer == "paper":
-        print("You really cutting down your opponent you win!\n")
+        print(Fore.GREEN + "You really cutting down your opponent you win!\n")
         player_score += 1
 
 
     elif player == "paper" and computer == "rock":
-        print("You really cover your opponent you win!\n") 
+        print(Fore.GREEN + "You really cover your opponent you win!\n") 
         player_score += 1
 
     else:
-        print("haha - you loose! Better luck next time!\n")
+        print(Fore.YELLOW + "haha - you loose! Better luck next time!\n")
         computer_score += 1    
 
-    # player_opt = input("Do you want to continue y or n:").lower()  
-    # if player_opt == "y":
-    #     continue
-    # else:
-    #     break    
+    
